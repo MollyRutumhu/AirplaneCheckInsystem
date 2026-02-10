@@ -1,0 +1,69 @@
+SERVER: Airline Server---> 1742
+================================================================================================
+Done:
+The server should accept a connection, send, receive information from the client and disconnect from the client
+check-in cannot start before the reservations and the boarding cannot start before the check-in
+only one client needs to be connected at any instance in time
+The first piece of information will tell the server which client it is communicating with
+
+array “passengerOnSeat" in the server is a two dimensional array: 2X4(seats)
+
+If the reservation client is connected, then the server must readUTF the seat name and the passenger name
+These pieces of information are used to update an array
+names of the passengers must be allocated to these positions
+Print out what is in the array.
+
+If “CheckIn” client is connected and identified, then send the same information that is printed out to the client in the same format.
+================================================================================================
+
+
+
+
+
+
+
+
+
+
+
+Client: Flight Reservations ---> JAVA SWING
+================================================================================================================================
+Done:
+The name of the first window’s object must be “airplane” and the name of the second must be “passenger”. 
+each button be 100 by 40 pixels (use setbounds for positions)
+
+if a button is pressed:
+1. the “Reservations Airplane” window must disappear.
+2. the “Reservations Passenger” must appear
+3. the button of the seat on the “Reservations Airplane” window must disappear
+4. the seat-number must be provided to the “Reservations Passenger” window. 
+
+enter key on the keyboard is pressed the program 
+Create a second class called “Communicator”.
+Inside this class should be a method called “sendToServer”.
+when enter clicked, must connect to the server using the “sendToServer” method
+
+sendToServer will first send:
+1. “Reservations” to server as an identifier
+2. the seat name
+3. the name of the passenger before disconnecting
+
+================================================================================================================================
+
+
+Client: CheckIn ---> JavaFX
+================================
+Done:
+identifying itself as “CheckIn” to the server
+The GUI should contain a text area
+================================
+
+
+
+
+
+
+
+
+
+
